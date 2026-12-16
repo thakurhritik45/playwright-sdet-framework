@@ -5,14 +5,14 @@ export class LoginPage {
     private readonly username:Locator;
     private readonly password:Locator;
     private readonly loginButton:Locator;
-    private readonly errorMessage:Locator;
+    readonly errorMessage:Locator;
 
     constructor(page: Page) {
         this.page=page;
         this.username=page.getByPlaceholder('Username');
         this.password=page.getByPlaceholder('Password');
         this.loginButton=page.getByRole('button',{name: 'Login'});
-        this.errorMessage=page.locator('[data-test="error"]');
+        this.errorMessage=page.getByTestId('error');
     }
 
     async goTo(url:string) {
@@ -29,7 +29,4 @@ export class LoginPage {
         return this.errorMessage.textContent();
     }
 
-    returnError() : Locator{
-        return this.errorMessage;
-    }
 }

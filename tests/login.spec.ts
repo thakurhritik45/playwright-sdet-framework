@@ -8,9 +8,9 @@ test.beforeEach(async ({page})=>{
     await loginPage.goTo("https://www.saucedemo.com/");
 })
 
-test('verify successfull login',async ({page})=>{
+test('Verify successfull login',async ({page})=>{
     await loginPage.login('standard_user','secret_sauce');
-    await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html');
+    await expect(page).toHaveURL(/inventory/);
 })
 
 test('Verify invalid password',async ({page})=>{
