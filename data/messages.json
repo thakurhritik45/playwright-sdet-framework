@@ -1,0 +1,11 @@
+{
+    "invalid":{
+        "username": "Epic sadface: Username and password do not match any user in this service",
+        "password": "Epic sadface: Username and password do not match any user in this service"
+    },
+
+    "empty": {
+        "username": "Epic sadface: Username is required",
+        "password": "Epic sadface: Password is required"
+    }
+}
