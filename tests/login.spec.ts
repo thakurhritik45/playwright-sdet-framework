@@ -4,7 +4,6 @@ import users from '../data/users.json';
 import messages from '../data/messages.json';
 
 test.beforeEach(async ({loginPage, page})=>{
-    loginPage = new LoginPage(page);
     await loginPage.goTo("https://www.saucedemo.com/");
 })
 
