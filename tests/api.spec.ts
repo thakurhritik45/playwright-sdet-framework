@@ -43,3 +43,8 @@ test('PUT - update data',async ({request})=>{
     const updatedBody = await updatedResponse.json();
     expect(updatedBody.name).toBe(updatedUser.name);
 })
+
+test('DELETE - delete user data', async ({request})=>{
+    const response = await request.delete('https://jsonplaceholder.typicode.com/users/1');
+    expect(response.status()).toBe(200);
+})
